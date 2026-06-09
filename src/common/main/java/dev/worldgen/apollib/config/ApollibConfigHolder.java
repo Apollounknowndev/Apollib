@@ -19,7 +19,7 @@ import java.nio.file.Path;
 import java.util.Optional;
 import java.util.function.UnaryOperator;
 
-public class ApollibConfigHolder<T extends ApollibCloneable> {
+public class ApollibConfigHolder<T extends ApollibCopyable<T>> {
 	public static final Logger LOGGER = LoggerFactory.getLogger("apollib");
 	@Expect public static final Path CONFIG_DIRECTORY;
 	

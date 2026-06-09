@@ -7,7 +7,7 @@ import com.mojang.serialization.JsonOps;
 import dev.worldgen.apollib.Apollib;
 import dev.worldgen.apollib.client.gui.element.ApollibRowHelper;
 import dev.worldgen.apollib.client.gui.element.backport.ScrollableLayout;
-import dev.worldgen.apollib.config.ApollibCloneable;
+import dev.worldgen.apollib.config.ApollibCopyable;
 import dev.worldgen.apollib.config.ApollibConfigHolder;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
@@ -27,7 +27,7 @@ import java.io.StringWriter;
 import java.util.Comparator;
 import java.util.function.Consumer;
 
-public class ApollibConfigScreen<T extends ApollibCloneable> extends Screen {
+public class ApollibConfigScreen<T extends ApollibCopyable<T>> extends Screen {
 	public static final Identifier BACKGROUND = Identifier.fromNamespaceAndPath(Apollib.MOD_ID, "background");
 	
 	protected final String modId;
@@ -44,7 +44,7 @@ public class ApollibConfigScreen<T extends ApollibCloneable> extends Screen {
 		this.modId = modId;
 		this.parent = parent;
 		this.configHolder = configHolder;
-		this.modifiedState = (T) this.configHolder.getState().clone();
+		this.modifiedState = this.configHolder.getState().copy();
 		this.listBuilder = listBuilder;
 	}
 	
