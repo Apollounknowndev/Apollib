@@ -1,0 +1,9 @@
+{
+  "config.apollib.export": "Экспортировать",
+  "config.apollib.default": "По умолчанию:",
+  "config.apollib.done": "Сохранить и закрыть",
+  "config.apollib.back.tooltip": "Закройте экран, не сохраняя никаких изменений.",
+  "config.apollib.done.tooltip": "Сохраните изменения и закройте экран.",
+  "config.apollib.export.tooltip": "Экспортирует текущий файл конфигурации в буфер обмена.",
+  "config.apollib.back": "Назад"
+}
